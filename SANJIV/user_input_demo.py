@@ -1,0 +1,16 @@
+name = input("enter your name:")
+print("hello,"+name +"!")
+
+age = int(input("enter your age:"))  #string - number
+print("you will be", age + 1, " next year,")
+
+price = float(input("enter the price:"))   #string - decimal number
+discount = price +0.1
+print("discount is :",discount)
+
+answer = input("Are you a student? yes or no:")
+is_student = answer == "yes"
+if is_student:
+    print("welcome student")
+else:
+    print("hello guest")
